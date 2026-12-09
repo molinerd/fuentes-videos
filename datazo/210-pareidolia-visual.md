@@ -1,0 +1,12 @@
+<https://laopinion.com/wp-content/uploads/sites/3/2019/11/enchufe.jpg?resize=480,270&quality=80>  
+<https://aceroselectroforjados.com/wp-content/uploads/2023/02/humedad-por-condensacion.jpg>  
+<https://www.murprotec.es/wp-content/uploads/2018/05/Humedades-Paredes.jpg>  
+<https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Friedrich-Johann-Justin-Bertuch_Mythical-Creature-Dragon_1806.jpg/1200px-Friedrich-Johann-Justin-Bertuch_Mythical-Creature-Dragon_1806.jpg>  
+<https://animales.me/wp-content/uploads/2020/04/conejo-blanco.jpg>  
+<https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2020/03/voldemort-1885787.jpg?tf=3840x>  
+<https://www.abc.es/ciencia/abci-ciencia-explica-misterio-pareidolias-no-dejamos-caras-todas-partes-202008172104_noticia.html?ref=https%3A%2F%2Fwww.abc.es%2Fciencia%2Fabci-ciencia-explica-misterio-pareidolias-no-dejamos-caras-todas-partes-202008172104_noticia.html>  
+<https://okhumedades.com/wp-content/uploads/2020/11/capilaridad.jpg>  
+<https://imgix.ranker.com/list_img_v2/12869/2772869/original/scariest-pareidolia-photos?fit=crop&fm=pjpg&q=80&dpr=2&w=1200&h=720>  
+<https://robertblinov.net/blog/pictures/IMG_0972.jpeg.jpg>  
+<https://ivam.es/wp-content/uploads/actividades/pareidolia-hipercubica-estudio-abierto-carlos-maiques/Pareidolia_Hipercubica_045-1024x768.jpg>  
+<https://i.imgflip.com/1w4qbl.jpg?a484008>  

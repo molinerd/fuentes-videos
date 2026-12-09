@@ -1,0 +1,9 @@
+<https://escapadas.mexicodesconocido.com.mx/wp-content/uploads/2023/02/Twiter-.jpeg>  
+<https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2019/07/23/1014537.jpg>  
+<https://pbs.twimg.com/media/BuwuYoLCUAEEtoT.jpg>  
+<https://i.redd.it/ncaakt9oq3g41.jpg>  
+<https://www.mivah.go.cr/Documentos/precarios/Precario_Tugurio_GAM_Febrero_2005/SAN%20JOSE/DESAMPARADOS/PUEBLO%20NUEVO%20-%20SAPO%20TRISTE.pdf>  
+<https://www.reddit.com/r/mexico/comments/11qa8wo/es_cierto_que_existe_ciudad_g%C3%B3tica_en/>  
+<https://statics.eleconomista.com.ar/2021/12/61a76fc5b880e.jpg>  
+<https://images.pagina12.com.ar/styles/focal_3_2_470x313/public/2024-02/813056-taxis-20na.jpg?h=48ee214e&itok=qb4aps_E>  
+<https://x.com/leonardoguzman/status/1422380650682781699>  

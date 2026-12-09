@@ -1,0 +1,17 @@
+<https://www.youtube.com/watch?v=h8k48bXJDDc&list=RDh8k48bXJDDc&start_radio=1>  
+<https://www.youtube.com/watch?v=If3SXJeZzMQ>  
+<https://www.youtube.com/watch?v=aYYES8EDRQM>  
+<https://www.youtube.com/watch?v=ORbseYAkzRM&pp=ygUTdHdpbGlnaHQgem9uZSBpbnRybw%3D%3D>  
+<https://www.youtube.com/watch?v=O5b0ZxUWNf0&t=24s>  
+<https://cdn.britannica.com/09/150009-050-13A45EE8/Death-of-Socrates-canvas-Jacques-Louis-David-New-1787.jpg>  
+<https://www.youtube.com/watch?v=UHnVVEqKmYA&t=145s>  
+<https://www.youtube.com/watch?v=zO0sSJB1TrI>  
+<https://www.princeton.edu/sites/default/files/styles/scale_1440/public/images/2021/11/20180301_HarmanG_DJA_005-crp-even-more_0.jpg?itok=-RDJmhrK>  
+<https://www.unrevealedfiles.com/wp-content/uploads/2022/02/Artistic-illustration-of-Brain-in-a-Vat.jpg>  
+<https://cdn.britannica.com/36/100836-050-85229454/Hilary-Putnam.jpg>  
+<https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20251014112523980-0093:S1477175625000053:S1477175625000053_fig1.png?pub-status=live>  
+<https://media.licdn.com/dms/image/v2/D5612AQG3hx_CFyZU6A/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1731617050326?e=2147483647&v=beta&t=BZgjdsfsLJGqR_h64I57MTf5uQari6aV0x-KUZCcgnI>  
+<https://kureansiklopedi.com/_next/image?url=https%3A%2F%2Fcdn.t3pedia.org%2Fmedia%2Fuploads%2F2025%2F08%2F11%2FG9QzFshDJ8HR1j3p0eCS6L4ixnIzmT59.png&w=1280&q=100>  
+<https://www.youtube.com/watch?v=OpohbXB_JZU>  
+<https://www.preposterousuniverse.com/wp-content/uploads/library-big.jpg>  
+<https://www.currentaffairs.org/hubfs/Sean-Carroll-Online-Image2.jpg>  

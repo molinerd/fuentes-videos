@@ -1,0 +1,13 @@
+<https://www.youtube.com/watch?v=ZnkyX5X9Atw&ab_channel=WREYtube>  
+<https://www.youtube.com/watch?v=llS59-CRNFw>  
+<https://m.media-amazon.com/images/M/MV5BNWM5NzNmNTQtNGI1OC00MGJjLWI1MjItMDU5NGNiMmQ2OWUwXkEyXkFqcGc@._V1_.jpg>  
+<https://www.youtube.com/watch?v=-jzlgQNtxb0&ab_channel=CosasdeTele>  
+<https://www.youtube.com/watch?v=zDGNGdD9PXA&ab_channel=SebastianRG>  
+<https://www.youtube.com/watch?v=s2f0WiLjKtg&ab_channel=KOINCH>  
+<https://www.youtube.com/watch?v=8D0uZRWUI0c>  
+<https://www.youtube.com/watch?v=nTn43ratkt8>  
+<https://www.youtube.com/watch?v=J3Iqh4b4XKs&ab_channel=KaraD>  
+<https://www.youtube.com/watch?v=8n1EZFR4cLY&ab_channel=CaptainMr.Oracle>  
+<https://www.frigorificosada.com.ar/blog/wp-content/uploads/2023/11/Que-corte-es-el-bife-de-chorizo-por-que-se-llama-asi-y-como-se-cocina.jpg>  
+<https://m.media-amazon.com/images/M/MV5BMmI4MTM0NGMtZjE2NC00ODQwLWE1OTYtOWRmNmExNTdjZjYwXkEyXkFqcGc@._V1_.jpg>  
+<https://images.ecestaticos.com/5oEr7cxcKbw6dmS1pd96_q8zTrM=/244x0:1682x1078/1200x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4cc%2Fdf5%2F18e%2F4ccdf518e94e82e34d6b0acf79a2a762.jpg>  

@@ -1,0 +1,15 @@
+<https://www.youtube.com/watch?v=9CS7j5I6aOc&pp=ygUObWluZGJsb3duIG1lbWU%3D>  
+<https://www.youtube.com/watch?v=09FF5_aM9rY>  
+<https://www.youtube.com/watch?v=4003xkcTJmI>  
+<https://www.youtube.com/watch?v=NHwGlROQDWc>  
+<https://www.youtube.com/watch?v=nbdRf9b5fiw>  
+<https://www.youtube.com/watch?v=9sDUQt4suHk>  
+<https://www.youtube.com/watch?v=RAwu30MWHH8>  
+<https://m.media-amazon.com/images/M/MV5BNmFkOWMwYTctMTIxNC00OTRmLTk5M2ItZGE1MGY3OGQ3YTEyXkEyXkFqcGc@._V1_.jpg>  
+<https://www.youtube.com/watch?v=O8z5BXbFLCE>  
+<https://www.youtube.com/watch?v=NPX6Oc9rgbo>  
+<https://www.youtube.com/watch?v=nvoJ6cMUV5E>  
+<https://www.youtube.com/watch?v=xh244F_W9X4>  
+<https://www.gigipip.com/cdn/shop/files/bands-stone-leather-adjustable-chain-band-1218334332.png?v=1769539475>  
+<https://files.ekmcdn.com/speedmaster/images/gambler-cowboy-hat-black-wool-felt-with-ribbon-trim-9765-p.jpg?w=1000&h=1000&v=c32f2a6a-74fe-4ef5-8a63-7050de4ffa01>  
+<https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM0JGGrJpGmY6lgCtkWNn6puooyIMVfaQH_g&s>  

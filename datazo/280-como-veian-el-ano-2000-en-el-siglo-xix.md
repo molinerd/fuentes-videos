@@ -1,0 +1,15 @@
+<https://publicdomainreview.org/collection/a-19th-century-vision-of-the-year-2000/>  
+<https://en.wikipedia.org/wiki/En_L%27An_2000>  
+<https://commons.wikimedia.org/wiki/Category:France_in_XXI_Century_(fiction)>  
+<https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRtCIuOG92CDNNZ-oN06eDzDSWbmRwir3e3ZMFLRVL9apkIN-WEcMdiZsnR0Zmry2ZrYIJKw8hfT0AL1hW9iHq36_rBmyZsTKUhO2s5L7TV1ohIKAqp0pX1ohyyaIiexMZWkjGJ0Byljw/s1600/SAM_2732compr.jpg>  
+<https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrGf-7biSU2n0t4gXDkyF2nU9xL2wJTxLaQ63AxcATaItQI2HnYp_p0wJ0&s=10>  
+<https://pictures.abebooks.com/inventory/32317968070.jpg>  
+<https://cee.pwc.com/assets/web/drone-powered-solutions/drones_hero.jpeg>  
+<https://www.lanacion.com.ar/resizer/v2/los-mosaicos-en-las-videollamadas-grupales-Z6AUFOVOYNC65BH3J6RR4OS2NY.jpg?auth=f7b153608a55a60f8672684e4befe6b33cc2b2a971f0c2f34847e2c9d5592ed1&width=1200&height=800&quality=70&smart=true>  
+<https://www.youtube.com/watch?v=ab47XHidvwQ>  
+<https://www.youtube.com/watch?v=w_8NsPQBdV0>  
+<https://www.laizquierdadiario.com/IMG/arton142325.jpg>  
+<https://www.lanacion.com.ar/resizer/v2/la-roomba-i3-como-las-otras-aspiradoras-autonomas-G7MGLQRNBJAR7NQDGEW4QS2W3A.jpg?auth=6131649a2167d33d2f7720fb87c975dff78005e72694c7385067a1a70a659cc7&width=1200&height=800&quality=70&smart=true>  
+<https://laopinion.com/wp-content/uploads/sites/3/2026/01/tren-bala-mas-rapido-del-mundo-china.png?w=2600>  
+<https://www.youtube.com/watch?v=BCfsP3SsqYg>  
+<https://forlopd.es/wp-content/uploads/2025/07/riesgos-de-las-videollamadas-con-desconocidos.jpg>  

@@ -1,0 +1,15 @@
+<https://historia.nationalgeographic.com.es/a/origen-mapa-mundo-que-todos-usamos-y-por-que-piden-cambiarlo_24411>  
+<https://fotografias-2.larazon.es/clipping/cmsimages01/2021/12/15/80969454-4944-40DB-A9A3-C327AE47E462/69.jpg?crop=1280,720,x0,y279&width=1280&height=720&optimize=low&format=webply>  
+<https://external-preview.redd.it/the-map-that-started-it-all-mercators-1569-nova-et-aucta-v0-prf6uXJFsOaST9HHCm8Au5E5rPb62EszGT_wXZDoxR8.jpg?auto=webp&s=e992d47c5dd1a69be096f69b3f6e819e6fa7e36f>  
+<https://www.youtube.com/watch?v=gS3CehDWHTY>  
+<https://www.youtube.com/watch?v=Z5aEFcJIevE>  
+<https://www.youtube.com/watch?v=rDNy_AqPiHI>  
+<https://www.youtube.com/watch?v=H6dodjsvMJo>  
+<https://www.youtube.com/watch?v=g57mSGjZ5aU&list=RDg57mSGjZ5aU&start_radio=1>  
+<https://alchetron.com/cdn/arno-peters-b6b24d61-4baf-411f-9502-13789e8bab1-resize-750.jpeg>  
+<https://www.youtube.com/watch?v=6H2sLrbHGZM>  
+<https://m.media-amazon.com/images/M/MV5BY2I2Mzc0YjItN2I3MS00NjNjLWE5OWUtYmQzMjkxZjIwOGY5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg>  
+<https://www.youtube.com/watch?v=hlDW8tjS6ts>  
+<https://www.youtube.com/watch?v=xVTSHf3wglg>  
+<https://www.youtube.com/watch?v=m5Te3JZfPDM>  
+<https://www.youtube.com/watch?v=ld37YyHSE5w>  

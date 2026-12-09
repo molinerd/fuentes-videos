@@ -1,0 +1,13 @@
+<https://www.scandinavianarchaeology.com/wp-content/uploads/2022/06/Valdemar_Atterdag_brandskattar_Visby_1882.jpg>  
+<https://bigthink.com/wp-content/uploads/2022/09/Screen-Shot-2022-09-01-at-5.10.58-PM.jpg?quality=85&w=1200&h=675&crop=1>  
+<https://www.normandythenandnow.com/wp-content/uploads/2014/09/Sow_of_Falaise_execution.jpg>  
+<https://www.thevintagenews.com/wp-content/uploads/sites/65/2021/08/medieval-featured-photo.jpg>  
+<https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQw4g5ZU842I6i6gSAvsfWldj35LoxYtzS9w9SkJ9P0vcxaRbCy8C7g041&s=10>  
+<https://www.ebay.es/itm/222883077188>  
+<https://ensondeluz.com/2015/10/18/trashumancias-2015-viii-las-figuras-de-la-iglesia-de-la-trinidad-en-falaise-calvados/>  
+<https://www.instagram.com/p/DO1o9tikq6g/>  
+<https://www.historytoday.com/sites/default/files/inline-images/pigs.jpg>  
+<https://www.neatorama.com/story/In-1474-A-Swiss-Rooster-was-Put-on-Trial-for-Laying-an-Egg/>  
+<https://tienda.distribuidoraelcriollo.com/productos/17321.jpg>  
+<https://www.youtube.com/watch?v=sNYB_k4QkK4>  
+<https://media.wired.com/photos/6520b103a29b839c0f7c05a2/master/pass/In-Defense-Of-Rats-Science-531900677.jpg>  

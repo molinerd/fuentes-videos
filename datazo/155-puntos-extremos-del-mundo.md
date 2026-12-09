@@ -1,0 +1,9 @@
+<https://www.larazon.es/ciencia/que-nadie-vive-cima-everest_2023082964ed8a4a714dff0001c53325.html>  
+<https://www.lanacion.com.ar/el-mundo/rescate-en-el-everest-estaba-perdido-y-agarrado-a-una-cuerda-cuando-un-guia-le-salvo-la-vida-nid04062023/>  
+<https://www.zauca.com/website-design-cost-in-patna-rs-3800-web-designing-charges-in-patna-bihar/>  
+<https://es.mercopress.com/2018/03/18/santa-elena-se-abre-al-turismo-por-ahora-son-unos-80-por-semana-que-arriban-al-flamante-aeropuerto>  
+<https://spanish100.com/quito/>  
+<https://billiken.lat/interesante/ticlio-la-estacion-ferroviaria-mas-alta-de-america/>  
+<https://www.vivireltren.es/2012/01/el-ferrocarril-mas-extremo-del-mundo-qinghai-tibet/>  
+<https://www.waldentoys.com.ar/MLA-1489771442-juego-de-mesa-carrera-de-mente-azul-ruibal-original-r4110-_JM>  
+<https://exclusiva.com.ar/ciencia-tecnologia/made-in-argentina-preguntados-cumple-10-anos/>  

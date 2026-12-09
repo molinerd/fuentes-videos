@@ -1,0 +1,17 @@
+<https://cdn.britannica.com/24/82724-050-A1F9D0B9/CS-Lewis.jpg>  
+<https://www.youtube.com/watch?v=IC1_CidNWeo>  
+<https://cdn.britannica.com/35/94735-050-4E7CACDF/Conwy-Castle-River-Wales.jpg>  
+<https://media.vogue.co.uk/photos/5f2c1289b9b4e09049751600/4:3/w_4516,h_3387,c_limit/GettyImages-454086019.jpg>  
+<https://static.wixstatic.com/media/889099_cd574525e072414ebb3f7bf91b53ec54~mv2.jpg/v1/fill/w_900,h_900,al_c,q_85/Tim%20Lomas-min.jpg>  
+<https://www.philonomist.com/sites/default/files/2018-06/Nicholas%20Nassim%20TalebL1000991-Modifier_E_Caupeil.jpg>  
+<https://www.youtube.com/watch?v=pxvzEfI0BFU>  
+<https://www.youtube.com/watch?v=TxkbLM8FpUs>  
+<https://www.youtube.com/watch?v=Xz9a0DXHJwI>  
+<https://www.youtube.com/watch?v=v5IH_A-XPJ8>  
+<https://www.youtube.com/watch?v=0s7LXouEVPA>  
+<https://www.youtube.com/watch?v=NKqUqzDPFL0>  
+<https://www.youtube.com/watch?v=LyaCM8tdNlM>  
+<https://www.600discoslatam.com/wp-content/uploads/2024/07/007-joao-gilberto-chega.jpg>  
+<https://www.researchgate.net/publication/318489565/figure/fig7/AS:631675310592039@1527614538628/Figura-8-Thomas-Bridges-de-pie-al-centro-junto-a-ninos-fueguinos-de-la-mision.png>  
+<https://laopinionaustral.com.ar/media/uploads/2022/02/cristina-calderon-12309128390123.webp>  
+<https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s9212b403c0c381f1/image/i1282cf73312ec114/version/1539330222/image.jpg>  
